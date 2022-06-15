@@ -7,9 +7,9 @@
 ## 10 week
 * Role Distribution
 * Distributing roles of : 
-1. 서지원 : Algorithm and Back End
-2. 한성구 : Algorithm and Front End
-3. 박상현 : Algorithm and Back End
+1. 서지원 : Algorithm and Data Collection
+2. 한성구 : Algorithm and UI/UX
+3. 박상현 : Algorithm and PPT
 * Discuss how to implement the app
 * Discuss how admin will collect data and client see current location
 * Plans to build a database and a server
